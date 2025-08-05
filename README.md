@@ -1,0 +1,3 @@
+Court-Data Fetcher & Mini-Dashboard." This application will use a simple HTML form for user input and JavaScript to handle the logic. Due to the sandboxed nature of this environment and browser security restrictions, the data fetching and parsing will be simulated with a hardcoded HTML response. However, the code structure will demonstrate how a real application would perform these tasks.
+
+For data persistence, I will use Firebase Firestore to log each query and its response, fulfilling the storage requirement. The app will be styled with Tailwind CSS to ensure a clean and responsive user interface.
